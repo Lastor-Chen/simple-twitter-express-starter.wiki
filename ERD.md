@@ -1,0 +1,1 @@
+![simple-twitter ERD](https://live.staticflickr.com/65535/49133270841_a121ffa16a_b.jpg)
