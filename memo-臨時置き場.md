@@ -1,4 +1,5 @@
 ## 已遭遇問題
+- [ ] review 的精度
 - [ ] Model user.role 的用法
 - [x] git commit 格式
 - [x] branch 粒度 (一個 feature 對應一個 branch)
