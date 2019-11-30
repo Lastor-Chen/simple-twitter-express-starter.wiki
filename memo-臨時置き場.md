@@ -5,6 +5,7 @@
 - [x] branch 粒度 (一個 feature 對應一個 branch)
 
 ## 待討論
+- [ ] 再開一個看板，放 Done ?
 - [ ] 註冊頁面的 UX，以及 default avatar
 - [ ] 統一 Promise 處理方式，async/await or .then()
 - [ ] 統一 catch err 寫法
