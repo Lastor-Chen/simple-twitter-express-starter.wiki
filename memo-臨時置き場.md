@@ -1,4 +1,5 @@
 ## 已遭遇問題
+- [ ] bcrypt-nodejs 以破棄，提醒 bcryptjs 寫法不同
 - [ ] review 的精度
 - [ ] Model user.role 的用法
 - [x] git commit 格式
