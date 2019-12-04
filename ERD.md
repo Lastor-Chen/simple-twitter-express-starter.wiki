@@ -1,5 +1,5 @@
 ## 新版
-<a href="https://i.gyazo.com/538ed0cf5156a3a887ace8ec6918acce.png">
+<a href="https://i.gyazo.com/538ed0cf5156a3a887ace8ec6918acce.png" target="_blank">
   <img src="https://i.gyazo.com/538ed0cf5156a3a887ace8ec6918acce.png" width="100%">
 </a>
 
